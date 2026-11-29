@@ -12,7 +12,7 @@ Ziel ist es, eine Idee/Vision in den Vorstudienprozess einzubringen und mithilfe
 
 ```mermaid
 flowchart TB
-    IDEEN["6+ Projektideen<br/>Individuell formuliert<br/>Einheitliches Template, 1–2 Seiten"]
+    IDEEN["6+ Projektideen<br/>Individuell formuliert<br/>Einheitliches Template"]
 
     VOTING["Gemeinsame Vorstellung und Voting<br/>Alle sechs Mitglieder entscheiden mit"]
 
@@ -71,6 +71,6 @@ flowchart TB
 - [Sitzungsprotokolle](Protokolle/)
 - [Top 3 Projektideen](Top3/)
 
-## Meilenstein
+## Termine
 
-M1 – Vorstellung der Projektidee: 11.01.2027
+[Zu => Termine](Termine.md)

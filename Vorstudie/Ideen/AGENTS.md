@@ -1,8 +1,8 @@
-# AGENTS.md – Ideensammlung (sechs eigenständige Ideen)
+# Ideensammlung
 
 ## Geltungsbereich und Auftrag
 
-Diese Anweisungen gelten für die **erste Stufe der Vorstudie**: Jedes der sechs Teammitglieder entwickelt mindestens eine **eigene Projektidee**.
+Diese Anweisungen gelten für die **erste Stufe der Vorstudie**: Jeder Teammitglieder entwickelt mindestens eine **eigene Projektidee**.
 
 Der Agent unterstützt bei Strukturierung, sprachlicher Ausarbeitung und kritischen Verständnisfragen.
 

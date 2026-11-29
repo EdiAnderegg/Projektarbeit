@@ -38,4 +38,12 @@
 - [ ] Es liegt eine eindeutige Kandidatenliste für die Abstimmung vor.
 - [ ] Offene Verständnisfragen und allfällige Zusammenführungen sind protokolliert.
 
-**Dokumentation:** [`../Protokolle/`](../Protokolle/). **Nächster Schritt:** [Voting durchführen](voting_idee.md).
+---
+
+### Dokumentation
+
+[`../Protokolle/`](../Protokolle/)
+
+### Nächster Schritt
+
+[Voting durchführen](voting_idee.md)

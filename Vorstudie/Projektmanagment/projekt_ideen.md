@@ -24,13 +24,13 @@ Alle Teammitglieder sollen unabhängig voneinander Vorschläge erarbeiten könne
 6. **Zusammenspiel der Fachrichtungen:** Welche Hardware/Sensorik, Kommunikation, Infrastruktur und Software wären denkbar?
 7. **Offene Fragen:** Was muss erst noch geprüft werden (Machbarkeit, Budget, Datenschutz, Sicherheit usw.)?
 
-**Umfang:** Richtwert 1–2 A4-Seiten. Verständlicher Fliesstext statt Pflichtenheft, vollständiger Architektur oder endgültiger Komponentenwahl. Annahmen als Annahmen kennzeichnen; keine Kosten oder technischen Fakten erfinden.
+**Umfang:** Richtwert 1–8 A4-Seiten. Verständlicher Fliesstext statt Pflichtenheft, vollständiger Architektur oder endgültiger Komponentenwahl. Annahmen als Annahmen kennzeichnen; keine Kosten oder technischen Fakten erfinden.
 
 ## Ablauf
 
 1. Vorlage unter [`../Templates/Projektidee_Vorlage.docx`](../Templates/Projektidee_Vorlage.docx) lesen (falls im Repository vorhanden) und für die endgültige Einreichung die Word-Vorlage verwenden.
 2. Für KI-Unterstützung [`../Ideen/AGENTS.md`](../Ideen/AGENTS.md) verwenden. Der Agent erstellt **Text/Markdown**, nicht automatisch eine freigegebene Projektidee. Die Autorin oder der Autor prüft die Aussagen.
-3. Text in die Word-Vorlage übertragen, als eigene `.docx` speichern und unter [`../Ideen/`](../Ideen/) ablegen. Beispiel: `Idee_01_Kurztitel.docx`.
+3. Text in die Word-Vorlage übertragen, als eigene `.docx` speichern und unter [`../Ideen/`](../Ideen/) ablegen. Beispiel: `Idee_Kurztitel.docx`.
 4. Dokument im persönlichen GitHub-Issue verlinken; Issue zur Überprüfung in `Review` verschieben.
 5. Projektkoordination prüft nur Vollständigkeit und Lesbarkeit, **nicht die Beliebtheit der Idee**. Danach `Done`.
 

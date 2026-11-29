@@ -1,10 +1,10 @@
-# Interdisziplinäres IoT-Teamprojekt 2026/2027
+# Interdisziplinäres Teamprojekt 2026/2027
 
 ## Projektübersicht
 
 Im Rahmen der HF Informatik entwickeln drei
 Softwareentwickler und drei Systemtechniker
-gemeinsam eine praxisorientierte IoT-Lösung.
+gemeinsam eine praxisorientierte Lösung.
 
 Das Projekt umfasst die Ideenfindung, Konzeption,
 Realisierung, Einführung und Qualitätssicherung.
