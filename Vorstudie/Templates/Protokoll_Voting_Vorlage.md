@@ -47,6 +47,7 @@ Die Teilnehmenden berücksichtigten:
 | [Idee 4]    |         |      |
 | [Idee 5]    |         |      |
 | [Idee 6]    |         |      |
+| [Idee 7]    |         |      |
 
 ## 5. Vorläufige Top 3
 
@@ -68,14 +69,6 @@ noch keine technische Freigabe.
 Die drei favorisierten Ideen werden anhand
 der gemeinsamen Muss-Kriterien und der
 Machbarkeit überprüft.
-
-## 8. Weitere Aufgaben
-
-| Aufgabe            | Verantwortlich | Termin | Issue |
-| ------------------ | -------------- | ------ | ----- |
-| Kurzprüfung Idee 1 |                |        |       |
-| Kurzprüfung Idee 2 |                |        |       |
-| Kurzprüfung Idee 3 |                |        |       |
 
 ## 9. Nächster Schritt
 
