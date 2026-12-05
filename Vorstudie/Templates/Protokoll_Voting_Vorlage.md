@@ -48,6 +48,7 @@ Die Teilnehmenden berücksichtigten:
 | [Idee 5]    |         |      |
 | [Idee 6]    |         |      |
 | [Idee 7]    |         |      |
+| [Idee 8]    |         |      |
 
 ## 5. Vorläufige Top 3
 
