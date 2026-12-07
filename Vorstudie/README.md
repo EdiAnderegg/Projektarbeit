@@ -50,18 +50,57 @@ flowchart TB
 
 ## Vorgehensweise
 
-1. Mindestens sechs Projektideen dokumentieren.
-   _[Zu => Schritt eins](Projektmanagment/projekt_ideen.md)_
-2. Alle Ideen gemeinsam vorstellen.
-   _[Zu => Schritt zwei](Projektmanagment/idee_vorstellen.md)_
-3. Voting durchführen.
-   _[Zu => Schritt drei](Projektmanagment/voting_idee.md)_
-4. Die drei besten Ideen auswählen.
-   _[Zu => Schritt vier](Projektmanagment/top_idee.md)_
-5. Hauptidee A umfassende Vostudie.
-   _[Zu => Schritt fünf](Projektmanagment/vosrtudie_idee.md)_
-6. Elevator Pitch für den Expertenentscheid vorbereiten.
-   _[Zu => Schritt sechs](Projektmanagment/elevator_pitch.md)_
+## Vorgehensweise und Projektstand
+
+| Schritt | Vorgehen                                                    | Stand                   |
+| ------- | ----------------------------------------------------------- | ----------------------- |
+| 1       | [Projektideen sammeln](Projektmanagment/projekt_ideen.md)   | 8 Ideen eingereicht     |
+| 2       | [Ideen vorstellen](Projektmanagment/idee_vorstellen.md)     | 30.11.2026 durchgeführt |
+| 3       | [Voting](Projektmanagment/voting_idee.md)                   | 30.11.2026 durchgeführt |
+| 4       | [Top 3 auswählen](Projektmanagment/top_idee.md)             | Auswahl dokumentiert    |
+| 5       | [Hauptidee A vertiefen](Projektmanagment/vorstudie_idee.md) | In Bearbeitung          |
+| 6       | [Elevator Pitch](Projektmanagment/elevator_pitch.md)        | Geplant                 |
+
+## Bereits geleistete Arbeiten
+
+### Ideensammlung
+
+Acht Projektideen wurden anhand einer einheitlichen
+Vorlage dokumentiert und im Repository eingereicht.
+
+### Voting – 30.11.2026
+
+Sechs Teilnehmende haben insgesamt 18 Stimmen vergeben.
+
+| Idee                             | Stimmen |
+| -------------------------------- | ------: |
+| ExamSecure                       |       6 |
+| Gerätepass mit NFC               |       4 |
+| Modularer Schlafumgebungsmonitor |       4 |
+
+### Auswahl der Hauptidee
+
+Nach der anschliessenden fachlichen Bewertung
+entschied sich das Team für:
+
+- **A:** Gerätepass mit NFC
+- **B:** Modularer Schlafumgebungsmonitor
+- **C:** ExamSecure
+
+Die Auswahl ist ein interner Teamentscheid.
+Die rechnerische Bewertung ist im bestehenden
+Protokoll noch nicht vollständig nachvollziehbar.
+
+## Aktuelle Arbeiten
+
+Die Hauptidee A wird hinsichtlich Problemstellung,
+Zielen, Nutzen, Aufwand und Machbarkeit untersucht.
+
+**12.12.2026:** Vorgesehene Besprechung zur Kurzprüfung.
+
+**14.12.2026:** Geplantes internes Review.
+
+**11.01.2027:** Offizieller Expertenentscheid M1.
 
 ## Projektorganisation
 
@@ -74,3 +113,13 @@ flowchart TB
 ## Termine
 
 [Zu => Termine](Termine.md)
+
+## Relevante Dokumente
+
+- [Alle Projektideen](Ideen/)
+- [Top 3 und Motivationsgeschichten](Top3/README.md)
+- [Voting-Protokoll](Protokolle/1_Voting.md)
+- [Bewertungsprotokoll](Protokolle/2_Bewertungsmatrix_Top3.md)
+- [Kurzprüfung](Protokolle/3_Kurzpruefung_TopIdee.md)
+- [Vorlagen](Templates/)
+- [Termine](Termine.md)
