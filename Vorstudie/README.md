@@ -22,6 +22,8 @@ flowchart TB
 
     CHECK["Kurze Machbarkeitsprüfung<br/>aller drei Ideen"]
 
+    ROLLEN["Funktionen · Rollen · Zusammenarbeit<br/> bestimmen"]
+
     STUDIE["Vertiefte Vorstudie für Projekt A<br/>Anforderungen auf hoher Ebene<br/>Ziele · Varianten · Risiken<br/>Wirtschaftlichkeit · Empfehlung"]
 
     EXPERTEN["11.01.2027 – Expertenentscheid<br/>5-Minuten-Pitch<br/>Genehmigung oder Überarbeitung"]
@@ -36,14 +38,15 @@ flowchart TB
     B --> CHECK
     C --> CHECK
 
-    CHECK --> STUDIE
+    CHECK --> ROLLEN
+    ROLLEN --> STUDIE
     STUDIE --> EXPERTEN
 
     classDef standard fill:#1c1c1c,stroke:#777,color:#fff
     classDef selected fill:#003d30,stroke:#00c878,color:#fff
     classDef reserve fill:#252525,stroke:#777,color:#fff
 
-    class IDEEN,VOTING,CHECK,EXPERTEN standard
+    class IDEEN,VOTING,CHECK,ROLLEN,EXPERTEN standard
     class A,STUDIE selected
     class B,C reserve
 ```
@@ -93,14 +96,19 @@ Protokoll noch nicht vollständig nachvollziehbar.
 
 ## Aktuelle Arbeiten
 
-Die Hauptidee A wird hinsichtlich Problemstellung,
-Zielen, Nutzen, Aufwand und Machbarkeit untersucht.
+### Teamworkshop – 14.12.2026
 
-**12.12.2026:** Vorgesehene Besprechung zur Kurzprüfung.
+Im Teams-Meeting diskutieren wir gemeinsam mögliche
+Produktfunktionen, Projektrollen, Verantwortlichkeiten
+und die Zusammenarbeit der beiden Fachrichtungen.
 
-**14.12.2026:** Geplantes internes Review.
+Dabei berücksichtigen wir die Interessen, Stärken und
+Lernziele aller sechs Teammitglieder.
 
-**11.01.2027:** Offizieller Expertenentscheid M1.
+Die Ergebnisse bilden die Grundlage für die Aufteilung
+der vertieften Vorstudie.
+
+[Zu Rollen](Projektmanagment/Rollen.md)
 
 ## Projektorganisation
 
@@ -121,5 +129,6 @@ Zielen, Nutzen, Aufwand und Machbarkeit untersucht.
 - [Voting-Protokoll](Protokolle/1_Voting.md)
 - [Bewertungsprotokoll](Protokolle/2_Bewertungsmatrix_Top3.md)
 - [Kurzprüfung](Protokolle/3_Kurzpruefung_TopIdee.md)
+- [Rollen](Projektmanagment/Rollen.md)
 - [Vorlagen](Templates/)
 - [Termine](Termine.md)

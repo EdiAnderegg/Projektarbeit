@@ -30,6 +30,22 @@ Am 30.11.2026 wurden acht Projektideen vorgestellt und bewertet. Wir haben folge
 | B – Reserveprojekt | Modularer Schlafumgebungsmonitor |
 | C – Reserveprojekt | ExamSecure                       |
 
+## Demnächst
+
+### 14.12.2026 Teamworkshop zur Projektorganisation
+
+**Zeit:** 13:00 Uhr
+**Ort:** Online (Teams)
+
+- Besprechung von relevanten Funktionen für Hauptidee A - Gerätepass mit NFC.
+
+- Zusammenarbeit zwischen Softwareentwicklung und Systemtechnik, mögliche Projektrollen sowie die Interessen und Stärken unserer Teammitglieder.
+
+**Ziel:** Gemeinsam sinnvolle Verantwortlichkeiten, Arbeitsweisen und erste Arbeitspakete für die vertiefte Vorstudie festlegen.
+
+- [Workshop und Vorgehen](Vorstudie/Projektmanagment/Workshop_14122026.md)
+- [Rollen und Zusammenarbeit](Projektorganisation/Rollen_und_Zusammenarbeit.md)
+
 ## Aktueller Meilenstein
 
 **M1 – Vorstellung Projektidee: 11.01.2027**

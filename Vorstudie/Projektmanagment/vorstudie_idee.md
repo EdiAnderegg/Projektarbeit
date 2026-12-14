@@ -46,6 +46,11 @@ Alle sechs arbeiten weiterhin fachlich mit. Die Rollen beschreiben zusätzliche 
 
 Die genaue Zuweisung im Team beschliessen. Die QA-Personen sollten **nicht ausschliesslich ihre eigenen Beiträge freigeben**. Die Rollen ersetzen nicht die Mitverantwortung aller für Integration und Projektresultat.
 
+**Hinweis:** Die folgende Tabelle ist ein bisheriger **Diskussionsvorschlag**, keine verbindliche Aufteilung. Requirements Engineering und QA sind relevante Funktionen, müssen aber keine eigenständigen Rollen sein. Das Team bespricht am 14.12. zunächst Stärken, Interessen und nötige Aufgaben; erst danach werden Verantwortlichkeiten und Tandems vereinbart.
+
+- [Rollen](Rollen.md)
+- [Arbeitspakete](Arbeitspakete_Vorstudie.md)
+
 ## 4. Beispiel für GitHub-Issues
 
 - `Ist-Zustand und Problemkatalog erheben` – RE-Paar, mit Reviews durch beide Koordinationen.
@@ -58,7 +63,7 @@ Die genaue Zuweisung im Team beschliessen. Die QA-Personen sollten **nicht aussc
 
 Jedes Issue erhält: verantwortliche Person, konkretes Ergebnis, Link zum Abschnitt/Dokument und kurze Akzeptanzkriterien. Niemand wartet allein auf eine andere Disziplin: unsichere Schnittstellen werden früh gemeinsam abgestimmt.
 
-## 5. Gemeinsames Review am 14.12.2026
+## 5. Gemeinsames Review
 
 Prüffragen: Ist das Problem relevant? Sind die Muss-Ziele plausibel? Ist der Aufwand realistisch? Reicht das Budget? Sind die Beiträge beider Fachrichtungen klar? Welche Risiken oder Annahmen sind noch offen? Ist eine Variante fachlich empfehlbar?
 
