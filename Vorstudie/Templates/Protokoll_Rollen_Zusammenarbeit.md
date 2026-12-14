@@ -3,7 +3,7 @@
 **Datum:** 14.12.2026  
 **Beginn:** 13:00 Uhr  
 **Ort:** Microsoft Teams  
-**Moderation:** Eduard Anderegg und Sangieth Arunthavarajah  
+**Moderation:** Eduard Anderegg
 **Teilnehmende:** [Namen]  
 **Protokollführung:** [Name]  
 **Status:** Entwurf
