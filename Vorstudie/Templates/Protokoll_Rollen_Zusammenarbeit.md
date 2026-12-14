@@ -4,9 +4,9 @@
 **Beginn:** 13:00 Uhr  
 **Ort:** Microsoft Teams  
 **Moderation:** Eduard Anderegg
-**Teilnehmende:** [Namen]  
-**Protokollführung:** [Name]  
-**Status:** Entwurf
+**Teilnehmende:** 6  
+**Protokollführung:** Gemeinsam
+**Status:**
 
 ## 1. Ziel
 
